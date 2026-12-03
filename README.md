@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0216-combination-sum-iii](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0216-combination-sum-iii) |
 | [0219-contains-duplicate-ii](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0268-missing-number) |
+| [0300-longest-increasing-subsequence](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0300-longest-increasing-subsequence) |
 | [0313-super-ugly-number](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0313-super-ugly-number) |
 | [0347-top-k-frequent-elements](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0268-missing-number) |
+| [0300-longest-increasing-subsequence](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0300-longest-increasing-subsequence) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0441-arranging-coins](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0441-arranging-coins) |
 | [0713-subarray-product-less-than-k](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0713-subarray-product-less-than-k) |
@@ -341,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0131-palindrome-partitioning](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0131-palindrome-partitioning) |
 | [0198-house-robber](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0198-house-robber) |
+| [0300-longest-increasing-subsequence](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0300-longest-increasing-subsequence) |
 | [0313-super-ugly-number](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0313-super-ugly-number) |
 | [0392-is-subsequence](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0392-is-subsequence) |
 | [0877-stone-game](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0877-stone-game) |
@@ -562,4 +565,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/bhosaletanvi/DSA_Practice/tree/master/1201-ugly-number-iii) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
