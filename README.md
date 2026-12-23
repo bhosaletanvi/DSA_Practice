@@ -405,6 +405,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1070-product-sales-analysis-iii](https://github.com/bhosaletanvi/DSA_Practice/tree/master/1070-product-sales-analysis-iii) |
 | [1075-project-employees-i](https://github.com/bhosaletanvi/DSA_Practice/tree/master/1075-project-employees-i) |
 | [1148-article-views-i](https://github.com/bhosaletanvi/DSA_Practice/tree/master/1148-article-views-i) |
+| [1179-reformat-department-table](https://github.com/bhosaletanvi/DSA_Practice/tree/master/1179-reformat-department-table) |
 | [1251-average-selling-price](https://github.com/bhosaletanvi/DSA_Practice/tree/master/1251-average-selling-price) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/bhosaletanvi/DSA_Practice/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 | [1661-average-time-of-process-per-machine](https://github.com/bhosaletanvi/DSA_Practice/tree/master/1661-average-time-of-process-per-machine) |
