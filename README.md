@@ -206,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0342-power-of-four) |
 | [0441-arranging-coins](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0441-arranging-coins) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0672-bulb-switcher-ii](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0877-stone-game) |
 | [1201-ugly-number-iii](https://github.com/bhosaletanvi/DSA_Practice/tree/master/1201-ugly-number-iii) |
@@ -445,6 +446,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0389-find-the-difference) |
+| [0672-bulb-switcher-ii](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0672-bulb-switcher-ii) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/bhosaletanvi/DSA_Practice/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Heap (Priority Queue)
 |  |
@@ -514,6 +516,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0079-word-search](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0079-word-search) |
 | [0211-design-add-and-search-words-data-structure](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0211-design-add-and-search-words-data-structure) |
+| [0672-bulb-switcher-ii](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0672-bulb-switcher-ii) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -597,4 +600,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0319-bulb-switcher) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
