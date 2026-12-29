@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0137-single-number-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0162-find-peak-element) |
+| [0164-maximum-gap](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0164-maximum-gap) |
 | [0189-rotate-array](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0198-house-robber) |
 | [0204-count-primes](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0204-count-primes) |
@@ -339,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0075-sort-colors) |
+| [0164-maximum-gap](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0164-maximum-gap) |
 | [0215-kth-largest-element-in-an-array](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0268-missing-number) |
@@ -467,6 +469,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bucket Sort
 |  |
 | ------- |
+| [0164-maximum-gap](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0164-maximum-gap) |
 | [0347-top-k-frequent-elements](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0692-top-k-frequent-words) |
@@ -604,4 +607,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0672-bulb-switcher-ii) |
+## Radix Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0164-maximum-gap) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/bhosaletanvi/DSA_Practice/tree/master/0164-maximum-gap) |
 <!---LeetCode Topics End-->
